@@ -1,0 +1,49 @@
+{
+  "name": "Kilómetros y Gastos — Coche de Empresa",
+  "short_name": "Km Empresa",
+  "description": "Control diario de kilómetros y gastos de diésel y AdBlue para tu coche de empresa, con resúmenes mensuales, CSV/Excel y PDF.",
+  "lang": "es-ES",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "categories": ["business", "finance", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Registrar kilómetros",
+      "short_name": "+ Km",
+      "description": "Añadir kilómetros de salida y llegada del día",
+      "url": "./index.html?action=add-km",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Registrar repostaje",
+      "short_name": "+ Repostaje",
+      "description": "Añadir repostaje de diésel o AdBlue",
+      "url": "./index.html?action=add-fuel",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
